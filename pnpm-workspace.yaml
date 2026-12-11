@@ -1,0 +1,12 @@
+packages:
+  - server
+  - client
+
+# ponytail: build-скрипти вимкнено — потрібні бінарники вже є в пакетах (optional deps / bin/)
+allowBuilds:
+  esbuild: false # бінарник ставиться через optional deps
+  onnxruntime-node: false # postinstall лише докачує CUDA для Linux; CPU-бінарники вбудовані
+  protobufjs: false # postinstall лише перевіряє версію
+
+minimumReleaseAgeExclude:
+  - '@sveltejs/kit@3.5.1'

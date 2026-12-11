@@ -1,0 +1,10 @@
+{
+  "name": "cw",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel -r dev",
+    "build": "pnpm -F cw-client build",
+    "check": "pnpm -r check",
+    "test": "pnpm -r test"
+  }
+}
